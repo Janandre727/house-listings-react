@@ -6,9 +6,8 @@ import ListingList from "./ListingList";
 function App() {
   return <div>
     <Message />
-    <ListingCard title="Beach Villa" />
+    <ListingList/>
     <Counter />
-    <ListingList />
   </div>;
 }
 
