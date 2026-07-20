@@ -1,5 +1,17 @@
- function ListingCard(props: { listing: { title: string, location: string, price: number, beds: number, baths: number, sqm: number } }) {
-  return <div>
+ function ListingCard(
+    props: { 
+    listing: {
+     title: string,
+     location: string, 
+     price: number, 
+     beds: number, 
+     baths: number, 
+     sqm: number 
+    }
+}
+) 
+{
+ return <div>
       <h2>{props.listing.title}</h2>
       <p>{props.listing.location}</p>
       <p>${props.listing.price.toLocaleString()}</p>
